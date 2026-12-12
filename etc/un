@@ -63,11 +63,11 @@ un      https://github.com/thedynamiclinker/un
 # and the repos may not yet exist. uncommented
 # universes can be assumed to exist by un
 
-nu      https://github.com/notarealdeveloper/lord   gen     # the smallest of seeds
+nu      https://github.com/the-third-mountain/lord  gen     # the smallest of seeds
 gen     https://github.com/the-third-mountain/lord  gen     # a bit more than the seed
 lord    https://github.com/the-third-mountain/lord  master  # preparation for coming of yhwh
-yhwh    https://github.com/thedynamiclinker/yhwh            # base system for all of YHWH's apps
-YHWH    https://github.com/thedynamiclinker/YHWH            # yhwh base with the YHWH app installed
+yhwh    https://github.com/yhwhs-sacred-landfill/yhwh-monolith # base system for all of YHWH's apps
+YHWH    https://github.com/yhwhs-sacred-landfill/yhwh-monolith # yhwh base with the YHWH app installed
 
 # physics
 #
